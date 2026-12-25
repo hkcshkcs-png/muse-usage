@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T21:45:48.099195+08:00",
-  "updated_at_text": "12-25 21:45",
+  "updated_at": "2026-12-26T00:45:46.402752+08:00",
+  "updated_at_text": "12-26 00:45",
   "plan": "free",
-  "used_pct": 64,
-  "remaining_pct": 36,
+  "used_pct": 69,
+  "remaining_pct": 31,
   "reset_at": "2026-12-27T10:20:00+08:00",
   "reset_text": "12-27 10:20",
-  "additional_tokens_used_pct": null,
-  "additional_tokens_left": null,
+  "additional_tokens_used_pct": 0,
+  "additional_tokens_left": "3B",
   "status": "ok"
 }
